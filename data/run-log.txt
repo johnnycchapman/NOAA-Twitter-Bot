@@ -768,3 +768,6 @@ Tweet posted successfully! {'data': {'edit_history_tweet_ids': [''], 'id': '2138
 2026-12-31T12:00:37Z - run completed
 Tweet posted successfully! {'data': {'edit_history_tweet_ids': [''], 'id': '2138606245720592717', 'text': 'NOAA Conditions for 12/31/2026\n📍 Station: 41013\n🌊 Wave Height: 2.6 ft\n🌡️  Water Temp: 59.2 °F\n💨 Wind: 17.9 mph from N\n⬇️  Low Tides: 7:37am, 7:53pm\n⬆️  High Tides: 12:59am, 1:13pm\n🌅 Sunset: 5:11pm\n#NOAA #WrightsvilleBeach #Wilmington'}}
 ---
+2027-01-01T12:00:27Z - run completed
+Tweet posted successfully! {'data': {'edit_history_tweet_ids': [''], 'id': '2138968591718309895', 'text': 'NOAA Conditions for 1/1/2027\n📍 Station: 41013\n🌊 Wave Height: 3.6 ft\n🌡️  Water Temp: 69.1 °F\n💨 Wind: 13.4 mph from N\n⬇️  Low Tides: 8:36am, 8:46pm\n⬆️  High Tides: 1:55am, 2:07pm\n🌅 Sunset: 5:12pm\n#NOAA #WrightsvilleBeach #Wilmington'}}
+---
